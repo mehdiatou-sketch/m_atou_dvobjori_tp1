@@ -16,7 +16,7 @@
             <li>Par instanciation dynamique <br> <img src="captures/Evidence 5.2.png"></li>
             <li>En utilisant le Framework Spring:
                 <ul>
-                    <li>Version XML (provide evidence 5.3.1)</li>
+                    <li>Version XML <br> <img src="captures/Evidence 5.3.1 (Java).png"> <br> <img src="captures/Evidence 5.3.1 (XML).png"></li>
                     <li>Version Annotations (provide evidence 5.3.2)</li>
                 </ul>
             </li>
