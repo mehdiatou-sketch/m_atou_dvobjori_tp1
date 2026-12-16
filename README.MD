@@ -12,7 +12,7 @@
     <img src="captures/Evidence4.png">
     <p>Faire l'injection des dépendances :
         <ol>
-            <li>Par instanciation statique (provide evidence)</li>
+            <li>Par instanciation statique <br> <img src="captures/Evidence 5.1.png"></li>
             <li>Par instanciation dynamique (provide evidence)</li>
             <li>En utilisant le Framework Spring:
                 <ul>
