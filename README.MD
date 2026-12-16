@@ -13,11 +13,11 @@
     <p>Faire l'injection des dépendances :
         <ol>
             <li>Par instanciation statique <br> <img src="captures/Evidence 5.1.png"></li>
-            <li>Par instanciation dynamique (provide evidence)</li>
+            <li>Par instanciation dynamique <br> <img src="captures/Evidence 5.2.png"</li>
             <li>En utilisant le Framework Spring:
                 <ul>
-                    <li>Version XML (provide evidence)</li>
-                    <li>Version Annotations (provide evidence)</li>
+                    <li>Version XML (provide evidence 5.3.1)</li>
+                    <li>Version Annotations (provide evidence 5.3.2)</li>
                 </ul>
             </li>
         </ol>

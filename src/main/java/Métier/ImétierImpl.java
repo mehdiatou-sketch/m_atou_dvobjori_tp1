@@ -14,4 +14,7 @@ public class ImétierImpl implements IMétier{
         double t = dao.getData();
         return t * 43 / 3;
     }
+    public void setDao(IDao dao){
+        this.dao = dao;
+    }
 }
