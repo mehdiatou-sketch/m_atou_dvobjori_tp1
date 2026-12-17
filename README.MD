@@ -17,8 +17,9 @@
             <li>En utilisant le Framework Spring:
                 <ul>
                     <li>Version XML <br> <img src="captures/Evidence 5.3.1 (Java).png"> <br> <img src="captures/Evidence 5.3.1 (XML).png"></li>
-                    <li>Version Annotations (provide evidence 5.3.2)</li>
+                    <li>Version Annotations <br> <img src="captures/Evidence 5.3.2 (DAO).png"> <br> <img src="captures/Evidence 5.3.2 (DAO 2).png"> <br> <img src="captures/Evidence 5.3.2 (Métier).png"> <br> <img src="captures/Evidence 5.3.2 (Présentation).png"></li>
                 </ul>
             </li>
         </ol>
     </p>
+    <p>Statut du TP: <b>Complété</b></p>

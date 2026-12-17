@@ -1,5 +1,8 @@
 package IDao;
 
+import org.springframework.stereotype.Component;
+
+@Component("d")
 public class IDAOImpl  implements IDao{
     @Override
     public double getData() {
